@@ -12,6 +12,7 @@ Welcome to the GoGo Chess Dev Hub! If you are not a current developer of this DM
 Below are standard guidelines for opening new issues - if you are contributing.
 #### New Features
 Structure new feature issues like this:
+
 Feature Name [Importance Core/Extra]
 - Description
 - Intended Update
